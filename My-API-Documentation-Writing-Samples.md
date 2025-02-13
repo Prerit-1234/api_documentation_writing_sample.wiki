@@ -31,3 +31,30 @@ You can use the balance request to find out what's the amount available on a cre
 End-point for this request:
 
 `{{baseUrl}}/v1/balance`
+
+Responses will return standard codes.
+
+Response Code `200: OK`
+
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`
