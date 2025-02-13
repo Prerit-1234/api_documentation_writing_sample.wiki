@@ -19,6 +19,9 @@ give an example of how it may look like:
 What are the requests you can use...
 What can you expect as a response...
 
+200 OK....
+400 Bad Request...
+
 ## Functionality
 What can one do using Stripe API?
 
@@ -31,6 +34,8 @@ You can use the balance request to find out what's the amount available on a cre
 End-point for this request:
 
 `{{baseUrl}}/v1/balance`
+
+####Responses
 
 Responses will return standard codes.
 
@@ -57,4 +62,22 @@ Response Code `200: OK`
             }
         }
     ]
+}`
+
+
+####Parameters: 
+
+`Parameter1`: this is when you should use it; type; optional/mandatory; do we have prefixed values; enter an example...
+
+Response Code: `400 Bad Request`
+
+`{
+    "error": {
+        "code": "parameter_unknown",
+        "doc_url": "https://stripe.com/docs/error-codes/parameter-unknown",
+        "message": "Received unknown parameter: Parameter1",
+        "param": "Parameter1",
+        "request_log_url": "https://dashboard.stripe.com/test/logs/req_cIYKGHMN6CL6Tt?t=1739436771",
+        "type": "invalid_request_error"
+    }
 }`
